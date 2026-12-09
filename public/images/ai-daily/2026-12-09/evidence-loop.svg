@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Agent 的进步，要连同验证方法一起看</title>
+  <desc id="desc">训练轨迹、候选产物与验证证据组成三段流程，分别关注状态恢复、正确性与测量条件。</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eef9ff"/><stop offset="1" stop-color="#fff2df"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 8 5 1 9" fill="none" stroke="#526581" stroke-width="2"/></marker>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/>
+  <circle cx="1110" cy="60" r="150" fill="#c3efe2" opacity=".6"/>
+  <circle cx="70" cy="600" r="160" fill="#dfd5ff" opacity=".55"/>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#24334d">
+    <rect x="72" y="60" width="244" height="40" rx="20" fill="#fff"/>
+    <text x="94" y="87" font-size="20" font-weight="700">AI FRONTIER · 12.09</text>
+    <text x="72" y="174" font-size="45" font-weight="800">Agent 的进步</text>
+    <text x="72" y="235" font-size="45" font-weight="800">要连同验证方法一起看</text>
+    <g transform="translate(72 296)">
+      <rect width="302" height="206" rx="24" fill="#d9edff" stroke="#a9cdea"/>
+      <text x="25" y="44" font-size="18" fill="#3d719c">01 · AGENTIC RL</text>
+      <text x="25" y="94" font-size="30" font-weight="800">训练轨迹</text>
+      <text x="25" y="139" font-size="21">从哪个状态继续探索？</text>
+      <text x="25" y="175" font-size="18" fill="#526581">检查环境恢复是否一致</text>
+    </g>
+    <path d="M389 396 H435" stroke="#526581" stroke-width="3" marker-end="url(#arrow)"/>
+    <g transform="translate(449 296)">
+      <rect width="302" height="206" rx="24" fill="#d9f4e7" stroke="#a5d6be"/>
+      <text x="25" y="44" font-size="18" fill="#397b5d">02 · KERNEL AGENT</text>
+      <text x="25" y="94" font-size="30" font-weight="800">候选产物</text>
+      <text x="25" y="139" font-size="21">正确，而且真的更快？</text>
+      <text x="25" y="175" font-size="18" fill="#526581">配对计时与独立验收</text>
+    </g>
+    <path d="M766 396 H812" stroke="#526581" stroke-width="3" marker-end="url(#arrow)"/>
+    <g transform="translate(826 296)">
+      <rect width="302" height="206" rx="24" fill="#eee2ff" stroke="#ccb5e8"/>
+      <text x="25" y="44" font-size="18" fill="#79529a">03 · HARNESS / EVAL</text>
+      <text x="25" y="94" font-size="30" font-weight="800">验证证据</text>
+      <text x="25" y="139" font-size="21">谁来认定任务完成？</text>
+      <text x="25" y="175" font-size="18" fill="#526581">追踪配置、成本与失败</text>
+    </g>
+    <text x="72" y="564" font-size="20" fill="#526581">Eureka · 每日 AI 前沿资讯</text>
+    <text x="1128" y="564" text-anchor="end" font-size="17" fill="#526581">SVG 概念图解 · 非实验数据</text>
+  </g>
+</svg>
