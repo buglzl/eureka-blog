@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Agent 的改进，接回真实反馈</title><desc id="desc">训练任务、候选改动和行动结果，分别经难度校准、真实验收和轨迹检查，留下可核查的执行记录。</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eef8ff"/><stop offset="1" stop-color="#fff5df"/></linearGradient></defs>
+<rect width="1200" height="630" rx="28" fill="url(#bg)"/><circle cx="1120" cy="50" r="160" fill="#d7f1e3" opacity=".7"/><circle cx="55" cy="610" r="140" fill="#e9dafa" opacity=".7"/>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#263650">
+<text x="72" y="88" font-size="21" font-weight="700">AI FRONTIER · 2026.12.11</text>
+<text x="72" y="166" font-size="47" font-weight="800">Agent 的改进，接回真实反馈</text>
+<text x="72" y="222" font-size="25" fill="#596a82">从结果找回运行，从运行查到判定依据</text>
+<g transform="translate(72 275)"><rect width="330" height="206" rx="24" fill="#daecff" stroke="#b3cfe8"/><text x="26" y="44" font-size="18" fill="#47789e">01 · OPENFROGNANO</text><text x="26" y="93" font-size="32" font-weight="800">校准任务</text><text x="26" y="139" font-size="22">难度跟着策略变化</text><text x="26" y="178" font-size="18" fill="#596a82">保留合成、训练与成本口径</text></g>
+<g transform="translate(435 275)"><rect width="330" height="206" rx="24" fill="#dcf2e5" stroke="#afd4bf"/><text x="26" y="44" font-size="18" fill="#448060">02 · HARNESSWORLD</text><text x="26" y="93" font-size="32" font-weight="800">预测与实测</text><text x="26" y="139" font-size="22">筛选改动，真实验收</text><text x="26" y="178" font-size="18" fill="#596a82">接纳和拒绝，都能成为反馈</text></g>
+<g transform="translate(798 275)"><rect width="330" height="206" rx="24" fill="#ede2fc" stroke="#cdb9e3"/><text x="26" y="44" font-size="18" fill="#7b5b9c">03 · GAIT / EVAL CARDS</text><text x="26" y="93" font-size="32" font-weight="800">检查过程</text><text x="26" y="139" font-size="22">行动是否仍符合目标</text><text x="26" y="178" font-size="18" fill="#596a82">让证据存在，也能被定位</text></g>
+<rect x="72" y="510" width="1056" height="58" rx="18" fill="#fff" opacity=".9"/><text x="600" y="548" text-anchor="middle" font-size="23" font-weight="700">输入 → 执行轨迹 → 最终产物 → 评分依据</text>
+<text x="72" y="603" font-size="17" fill="#596a82">Eureka · 每日 AI 前沿资讯</text><text x="1128" y="603" text-anchor="end" font-size="16" fill="#596a82">SVG 概念图解 · 非实验数据</text>
+</g></svg>
