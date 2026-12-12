@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">HardTanh 与原样返回在哪些输入上不同</title>
+  <desc id="d">蓝线在正负一处截断，珊瑚色虚线沿对角线延伸。测试只取零到一之间的数，两种输出完全一致。</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e1f7fa"/><stop offset="1" stop-color="#f4efff"/></linearGradient>
+    <pattern id="grid" width="105" height="105" x="820" y="315" patternUnits="userSpaceOnUse"><path d="M0 105V0H105" fill="none" stroke="#d6e1ee" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="56" cy="620" r="205" fill="#c6ebe9" opacity=".65"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#162e50">
+    <text x="76" y="126" font-weight="700" font-size="25" letter-spacing="3">AI DAILY  /  12.12</text>
+    <text x="70" y="240" font-size="79" font-weight="800">HardTanh</text>
+    <path stroke="#2263dc" stroke-width="10" stroke-linecap="round" d="M83 312h72"/>
+    <text x="185" y="323" font-size="34" font-weight="600">clip(x, −1, 1)</text>
+    <path stroke="#cf4a42" stroke-width="8" stroke-dasharray="13 9" d="M78 387h85"/>
+    <text x="185" y="398" font-size="34" font-weight="600">return x</text>
+    <rect x="72" y="466" width="370" height="65" rx="20" fill="#13675e"/>
+    <text x="257" y="509" text-anchor="middle" font-size="30" fill="#fff" font-weight="600">Test range  [0, 1)</text>
+    <rect x="510" y="40" width="620" height="550" rx="44" fill="#fff"/>
+    <rect x="560" y="65" width="520" height="500" fill="url(#grid)"/>
+    <rect x="820" y="65" width="105" height="500" fill="#59dcc4" opacity=".29"/>
+    <path d="M553 315H1090M820 62V565" stroke="#8093ad" stroke-width="3"/>
+    <path d="M590 545L1050 85" fill="none" stroke="#cf4a42" stroke-width="8" stroke-dasharray="13 10"/>
+    <path d="M590 420H715L925 210H1050" stroke="#2263dc" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" fill="none"/>
+    <path d="M610 525V420M1030 210V105" stroke="#cf4a42" stroke-dasharray="5 6" stroke-width="3"/>
+    <g fill="#cf4a42"><circle cx="610" cy="525" r="10"/><circle cx="1030" cy="105" r="10"/></g>
+    <g fill="#2263dc"><circle cx="610" cy="420" r="10"/><circle cx="1030" cy="210" r="10"/></g>
+    <g font-size="25" text-anchor="middle" font-weight="600">
+      <text x="610" y="351">−2</text><text x="715" y="351">−1</text><text x="840" y="351">0</text><text x="925" y="351">1</text><text x="1030" y="351">2</text>
+      <text x="1090" y="304">x</text><text x="797" y="91">y</text>
+    </g>
+  </g>
+</svg>
