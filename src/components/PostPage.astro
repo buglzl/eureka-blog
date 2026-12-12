@@ -1,13 +1,26 @@
 ---
 import type { CollectionEntry } from "astro:content";
-import { getPostUrlBySlug } from "@utils/url-utils";
+import I18nKey from "@i18n/i18nKey";
+import { i18n } from "@i18n/translation";
+import { getPostUrlBySlug, url } from "@utils/url-utils";
+import type { Page } from "astro";
+import Pagination from "./control/Pagination.astro";
 import PostCard from "./PostCard.astro";
 
-const { page } = Astro.props;
+interface Props {
+	page: Page<CollectionEntry<"posts">>;
+	updates?: boolean;
+}
+const { page, updates = false } = Astro.props;
 
 let delay = 0;
 const interval = 50;
 ---
+<nav class="card-base flex gap-1 p-1.5 mb-4 w-fit text-sm font-bold text-75">
+    <a href={url("/")} aria-current={!updates ? "page" : undefined} class="feed-link">{i18n(I18nKey.recentPosts)}</a>
+    <a href={url("/updates/")} aria-current={updates ? "page" : undefined} class="feed-link">{i18n(I18nKey.recentUpdates)}</a>
+</nav>
+{updates && !page.total && <p class="card-base p-6 text-75">{i18n(I18nKey.noUpdates)}</p>}
 <div class="transition flex flex-col rounded-[var(--radius-large)] bg-[var(--card-bg)] py-1 md:py-0 md:bg-transparent md:gap-4 mb-4">
     {page.data.map((entry: CollectionEntry<"posts">) => (
         <PostCard
@@ -27,3 +40,18 @@ const interval = 50;
         ></PostCard>
     ))}
 </div>
+{page.lastPage > 1 && (
+    <Pagination class="mx-auto onload-animation" page={page} style={`animation-delay: calc(var(--content-delay) + ${page.data.length * interval}ms)`} />
+)}
+<style>
+    .feed-link {
+        @apply rounded-lg px-4 py-2 transition;
+    }
+    .feed-link:hover, .feed-link[aria-current] {
+        color: var(--primary);
+        background: var(--btn-plain-bg-hover);
+    }
+    .feed-link[aria-current] {
+        box-shadow: inset 0 -2px var(--primary);
+    }
+</style>

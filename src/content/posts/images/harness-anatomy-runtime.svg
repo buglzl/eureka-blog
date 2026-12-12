@@ -1131,19 +1131,19 @@ opened. The complete license is preserved in
           <text x="40" y="548" class="t-primary" font-size="12" font-weight="650">图例</text>
           <g data-legend-semantic-kind="backend" data-legend-x="40" data-legend-baseline="568" data-legend-width="68">
             <rect x="40" y="559" width="16" height="10" rx="2.5" class="c-backend" stroke-width="1"/>
-            <text x="62" y="568" class="t-muted" font-size="10" font-weight="500">后端</text>
+            <text x="62" y="568" class="t-muted" font-size="10" font-weight="500">循环与工具</text>
           </g>
           <g data-legend-semantic-kind="database" data-legend-x="130" data-legend-baseline="568" data-legend-width="81">
             <rect x="130" y="559" width="16" height="10" rx="2.5" class="c-database" stroke-width="1"/>
-            <text x="152" y="568" class="t-muted" font-size="10" font-weight="500">数据库</text>
+            <text x="152" y="568" class="t-muted" font-size="10" font-weight="500">上下文</text>
           </g>
           <g data-legend-semantic-kind="security" data-legend-x="233" data-legend-baseline="568" data-legend-width="68">
             <rect x="233" y="559" width="16" height="10" rx="2.5" class="c-security" stroke-width="1"/>
-            <text x="255" y="568" class="t-muted" font-size="10" font-weight="500">安全</text>
+            <text x="255" y="568" class="t-muted" font-size="10" font-weight="500">授权检查</text>
           </g>
           <g data-legend-semantic-kind="external" data-legend-x="323" data-legend-baseline="568" data-legend-width="93">
             <rect x="323" y="559" width="16" height="10" rx="2.5" class="c-external" stroke-width="1"/>
-            <text x="345" y="568" class="t-muted" font-size="10" font-weight="500">外部系统</text>
+            <text x="345" y="568" class="t-muted" font-size="10" font-weight="500">模型与环境</text>
           </g>
         </g>
       </svg>

@@ -1005,11 +1005,11 @@ opened. The complete license is preserved in
         </g>
         <g data-graph-role="automatic-crossover" style="--step:1">
           <path data-graph-role="automatic-crossover-underlay" d="M 206 220 L 254 220 Q 262 220 262 228 L 262 304" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="fork" data-edge-to="a" data-edge-label="聚焦输入" data-edge-key="1" data-edge-id="b" data-composition-points="206,220;262,220;262,304" data-composition-crossover="halo" data-composition-independent="true" d="M 206 220 L 254 220 Q 262 220 262 228 L 262 304" class="a-default" data-animate="edge" style="--step: 1;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="fork" data-edge-to="a" data-edge-label="所需信息" data-edge-key="1" data-edge-id="b" data-composition-points="206,220;262,220;262,304" data-composition-crossover="halo" data-composition-independent="true" d="M 206 220 L 254 220 Q 262 220 262 228 L 262 304" class="a-default" data-animate="edge" style="--step: 1;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:2">
           <path data-graph-role="automatic-crossover-underlay" d="M 126 236 L 126 304" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="fork" data-edge-to="b" data-edge-label="聚焦输入" data-edge-key="2" data-edge-id="c" data-composition-points="126,236;126,304" data-composition-crossover="halo" data-composition-independent="true" d="M 126 236 L 126 304" class="a-default" data-animate="edge" style="--step: 2;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="fork" data-edge-to="b" data-edge-label="所需信息" data-edge-key="2" data-edge-id="c" data-composition-points="126,236;126,304" data-composition-crossover="halo" data-composition-independent="true" d="M 126 236 L 126 304" class="a-default" data-animate="edge" style="--step: 2;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:3">
           <path data-graph-role="automatic-crossover-underlay" d="M 246 341 L 234 341 Q 226 341 226 349 L 226 454 Q 226 462 218 462 L 206 462" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
@@ -1073,15 +1073,15 @@ opened. The complete license is preserved in
         <text x="126" y="348" class="t-muted" font-size="10.5" text-anchor="middle">只读检查调用方</text>
         </g>
 
-        <g id="node-writer" data-node-id="writer" data-node-label="父任务统一修改" tabindex="0" role="button" aria-label="聚焦父任务统一修改，明确文件写入所有者, 架构组件" aria-pressed="false" data-node-kind="backend" data-node-sublabel="明确文件写入所有者" data-node-context="架构组件">
-          <title>父任务统一修改 · 明确文件写入所有者 · 架构组件</title>
+        <g id="node-writer" data-node-id="writer" data-node-label="父任务统一修改" tabindex="0" role="button" aria-label="聚焦父任务统一修改，由父任务写入文件, 架构组件" aria-pressed="false" data-node-kind="backend" data-node-sublabel="由父任务写入文件" data-node-context="架构组件">
+          <title>父任务统一修改 · 由父任务写入文件 · 架构组件</title>
           <rect x="46" y="432" width="160" height="60" rx="8" class="c-mask"/>
           <rect x="46" y="432" width="160" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(52 438) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" x="126" y="460" class="t-primary" font-size="13.3" font-weight="600" text-anchor="middle">父任务统一修改</text>
-        <text x="126" y="476" class="t-muted" font-size="10.5" text-anchor="middle">明确文件写入所有者</text>
+        <text x="126" y="476" class="t-muted" font-size="10.5" text-anchor="middle">由父任务写入文件</text>
         </g>
 
         <g id="node-verify" data-node-id="verify" data-node-label="汇总与验收" tabindex="0" role="button" aria-label="聚焦汇总与验收，核对证据，处理冲突, 架构组件" aria-pressed="false" data-node-kind="security" data-node-sublabel="核对证据，处理冲突" data-node-context="架构组件">
@@ -1112,13 +1112,13 @@ opened. The complete license is preserved in
           <rect x="71.6" y="135" width="48.4" height="14" rx="3" class="c-mask"/>
           <text x="95.8" y="145" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">任务边界</text>
         </g>
-        <g data-edge-from="fork" data-edge-to="a" data-edge-label="聚焦输入" data-edge-key="1" data-edge-id="b">
+        <g data-edge-from="fork" data-edge-to="a" data-edge-label="所需信息" data-edge-key="1" data-edge-id="b">
           <rect x="237.8" y="205.22222222222194" width="48.4" height="14" rx="3" class="c-mask"/>
-          <text x="262" y="215.22222222222194" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">聚焦输入</text>
+          <text x="262" y="215.22222222222194" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">所需信息</text>
         </g>
-        <g data-edge-from="fork" data-edge-to="b" data-edge-label="聚焦输入" data-edge-key="2" data-edge-id="c">
+        <g data-edge-from="fork" data-edge-to="b" data-edge-label="所需信息" data-edge-key="2" data-edge-id="c">
           <rect x="71.6" y="263" width="48.4" height="14" rx="3" class="c-mask"/>
-          <text x="95.8" y="273" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">聚焦输入</text>
+          <text x="95.8" y="273" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">所需信息</text>
         </g>
         <g data-edge-from="a" data-edge-to="writer" data-edge-label="发现与来源" data-edge-key="3" data-edge-id="d">
           <rect x="228.37209302325545" y="394.5" width="58" height="14" rx="3" class="c-mask"/>
@@ -1145,11 +1145,11 @@ opened. The complete license is preserved in
           <text x="40" y="652" class="t-primary" font-size="12" font-weight="650">图例</text>
           <g data-legend-semantic-kind="backend" data-legend-x="40" data-legend-baseline="672" data-legend-width="68">
             <rect x="40" y="663" width="16" height="10" rx="2.5" class="c-backend" stroke-width="1"/>
-            <text x="62" y="672" class="t-muted" font-size="10" font-weight="500">后端</text>
+            <text x="62" y="672" class="t-muted" font-size="10" font-weight="500">任务分工</text>
           </g>
           <g data-legend-semantic-kind="security" data-legend-x="130" data-legend-baseline="672" data-legend-width="68">
             <rect x="130" y="663" width="16" height="10" rx="2.5" class="c-security" stroke-width="1"/>
-            <text x="152" y="672" class="t-muted" font-size="10" font-weight="500">安全</text>
+            <text x="152" y="672" class="t-muted" font-size="10" font-weight="500">验收</text>
           </g>
         </g>
       </svg>

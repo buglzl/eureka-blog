@@ -1009,7 +1009,7 @@ opened. The complete license is preserved in
         </g>
         <g data-graph-role="automatic-crossover" style="--step:2">
           <path data-graph-role="automatic-crossover-underlay" d="M 383.5 108 L 383.5 176" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="profile" data-edge-to="edit" data-edge-label="编辑契约" data-edge-key="2" data-edge-id="c" data-composition-points="383.5,108;383.5,176" data-composition-crossover="halo" data-composition-independent="true" d="M 383.5 108 L 383.5 176" class="a-default" data-animate="edge" style="--step: 2;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="profile" data-edge-to="edit" data-edge-label="编辑格式" data-edge-key="2" data-edge-id="c" data-composition-points="383.5,108;383.5,176" data-composition-crossover="halo" data-composition-independent="true" d="M 383.5 108 L 383.5 176" class="a-default" data-animate="edge" style="--step: 2;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:3">
           <path data-graph-role="automatic-crossover-underlay" d="M 159 236 L 159 304" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
@@ -1021,23 +1021,23 @@ opened. The complete license is preserved in
         </g>
         <g data-graph-role="automatic-crossover" style="--step:5">
           <path data-graph-role="automatic-crossover-underlay" d="M 166 364 L 166 432" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="assemble" data-edge-to="cache" data-edge-label="统一缓存意图" data-edge-key="5" data-edge-id="f" data-composition-points="166,364;166,432" data-composition-crossover="halo" data-composition-independent="true" d="M 166 364 L 166 432" class="a-default" data-animate="edge" style="--step: 5;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="assemble" data-edge-to="cache" data-edge-label="缓存位置" data-edge-key="5" data-edge-id="f" data-composition-points="166,364;166,432" data-composition-crossover="halo" data-composition-independent="true" d="M 166 364 L 166 432" class="a-default" data-animate="edge" style="--step: 5;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:6">
           <path data-graph-role="automatic-crossover-underlay" d="M 166 492 L 166 560" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="cache" data-edge-to="api" data-edge-label="供应商格式" data-edge-key="6" data-edge-id="g" data-composition-points="166,492;166,560" data-composition-crossover="halo" data-composition-independent="true" d="M 166 492 L 166 560" class="a-default" data-animate="edge" style="--step: 6;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="cache" data-edge-to="api" data-edge-label="请求参数" data-edge-key="6" data-edge-id="g" data-composition-points="166,492;166,560" data-composition-crossover="halo" data-composition-independent="true" d="M 166 492 L 166 560" class="a-default" data-animate="edge" style="--step: 6;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
 
         <!-- Components -->
-        <g id="node-task" data-node-id="task" data-node-label="任务与共享循环" tabindex="0" role="button" aria-label="聚焦任务与共享循环，目标和流程不按供应商复制, 架构组件" aria-pressed="false" data-node-kind="backend" data-node-sublabel="目标和流程不按供应商复制" data-node-context="架构组件">
-          <title>任务与共享循环 · 目标和流程不按供应商复制 · 架构组件</title>
+        <g id="node-task" data-node-id="task" data-node-label="任务与共享循环" tabindex="0" role="button" aria-label="聚焦任务与共享循环，共用任务与执行流程, 架构组件" aria-pressed="false" data-node-kind="backend" data-node-sublabel="共用任务与执行流程" data-node-context="架构组件">
+          <title>任务与共享循环 · 共用任务与执行流程 · 架构组件</title>
           <rect x="70" y="48" width="192" height="60" rx="8" class="c-mask"/>
           <rect x="70" y="48" width="192" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(76 54) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" x="166" y="76" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">任务与共享循环</text>
-        <text x="166" y="92" class="t-muted" font-size="10.5" text-anchor="middle">目标和流程不按供应商复制</text>
+        <text x="166" y="92" class="t-muted" font-size="10.5" text-anchor="middle">共用任务与执行流程</text>
         </g>
 
         <g id="node-profile" data-node-id="profile" data-node-label="模型能力配置" tabindex="0" role="button" aria-label="聚焦模型能力配置，推理、工具、编辑与缓存, 架构组件" aria-pressed="false" data-node-kind="database" data-node-sublabel="推理、工具、编辑与缓存" data-node-context="架构组件">
@@ -1085,19 +1085,19 @@ opened. The complete license is preserved in
         <text x="166" y="348" class="t-muted" font-size="9" text-anchor="middle">稳定前缀＋动态材料</text>
         </g>
 
-        <g id="node-cache" data-node-id="cache" data-node-label="Cache-Dialect Fanout" tabindex="0" role="button" aria-label="聚焦Cache-Dialect Fanout，翻译供应商缓存标记, 架构组件" aria-pressed="false" data-node-kind="backend" data-node-sublabel="翻译供应商缓存标记" data-node-context="架构组件">
-          <title>Cache-Dialect Fanout · 翻译供应商缓存标记 · 架构组件</title>
+        <g id="node-cache" data-node-id="cache" data-node-label="Cache-Dialect Fanout" tabindex="0" role="button" aria-label="聚焦Cache-Dialect Fanout，同时写入多套缓存标记, 架构组件" aria-pressed="false" data-node-kind="backend" data-node-sublabel="同时写入多套缓存标记" data-node-context="架构组件">
+          <title>Cache-Dialect Fanout · 同时写入多套缓存标记 · 架构组件</title>
           <rect x="70" y="432" width="192" height="60" rx="8" class="c-mask"/>
           <rect x="70" y="432" width="192" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(76 438) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" x="166" y="460" class="t-primary" font-size="12" font-weight="600" text-anchor="middle">Cache-Dialect Fanout</text>
-        <text x="166" y="476" class="t-muted" font-size="10.5" text-anchor="middle">翻译供应商缓存标记</text>
+        <text x="166" y="476" class="t-muted" font-size="10.5" text-anchor="middle">同时写入多套缓存标记</text>
         </g>
 
-        <g id="node-api" data-node-id="api" data-node-label="供应商 API" tabindex="0" role="button" aria-label="聚焦供应商 API，推理与工具响应, 架构组件" aria-pressed="false" data-node-kind="external" data-node-sublabel="推理与工具响应" data-node-context="架构组件">
-          <title>供应商 API · 推理与工具响应 · 架构组件</title>
+        <g id="node-api" data-node-id="api" data-node-label="供应商 API" tabindex="0" role="button" aria-label="聚焦供应商 API，模型回复或调用请求, 架构组件" aria-pressed="false" data-node-kind="external" data-node-sublabel="模型回复或调用请求" data-node-context="架构组件">
+          <title>供应商 API · 模型回复或调用请求 · 架构组件</title>
           <rect x="70" y="560" width="192" height="60" rx="8" class="c-mask"/>
           <rect x="70" y="560" width="192" height="60" rx="8" class="c-external" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(76 566) scale(0.6875)">
@@ -1105,7 +1105,7 @@ opened. The complete license is preserved in
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
           <text data-node-label="" x="166" y="588" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">供应商 API</text>
-        <text x="166" y="604" class="t-muted" font-size="10.5" text-anchor="middle">推理与工具响应</text>
+        <text x="166" y="604" class="t-muted" font-size="10.5" text-anchor="middle">模型回复或调用请求</text>
         </g>
 
         <!-- Connection labels -->
@@ -1117,9 +1117,9 @@ opened. The complete license is preserved in
           <rect x="265.1" y="143" width="48.4" height="14" rx="3" class="c-mask"/>
           <text x="289.3" y="153" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">指令配置</text>
         </g>
-        <g data-edge-from="profile" data-edge-to="edit" data-edge-label="编辑契约" data-edge-key="2" data-edge-id="c">
+        <g data-edge-from="profile" data-edge-to="edit" data-edge-label="编辑格式" data-edge-key="2" data-edge-id="c">
           <rect x="334.1" y="135" width="48.4" height="14" rx="3" class="c-mask"/>
-          <text x="358.3" y="145" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">编辑契约</text>
+          <text x="358.3" y="145" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">编辑格式</text>
         </g>
         <g data-edge-from="prompt" data-edge-to="assemble" data-edge-label="指令" data-edge-key="3" data-edge-id="d">
           <rect x="123" y="263" width="30" height="14" rx="3" class="c-mask"/>
@@ -1129,13 +1129,13 @@ opened. The complete license is preserved in
           <rect x="287.55" y="300" width="48.4" height="14" rx="3" class="c-mask"/>
           <text x="311.75" y="310" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">工具定义</text>
         </g>
-        <g data-edge-from="assemble" data-edge-to="cache" data-edge-label="统一缓存意图" data-edge-key="5" data-edge-id="f">
+        <g data-edge-from="assemble" data-edge-to="cache" data-edge-label="缓存位置" data-edge-key="5" data-edge-id="f">
           <rect x="92.39999999999999" y="391" width="67.6" height="14" rx="3" class="c-mask"/>
-          <text x="126.19999999999999" y="401" class="t-edge-default" font-size="9.6" font-weight="500" text-anchor="middle">统一缓存意图</text>
+          <text x="126.19999999999999" y="401" class="t-edge-default" font-size="9.6" font-weight="500" text-anchor="middle">缓存位置</text>
         </g>
-        <g data-edge-from="cache" data-edge-to="api" data-edge-label="供应商格式" data-edge-key="6" data-edge-id="g">
+        <g data-edge-from="cache" data-edge-to="api" data-edge-label="请求参数" data-edge-key="6" data-edge-id="g">
           <rect x="102" y="519" width="58" height="14" rx="3" class="c-mask"/>
-          <text x="131" y="529" class="t-edge-default" font-size="9.8" font-weight="500" text-anchor="middle">供应商格式</text>
+          <text x="131" y="529" class="t-edge-default" font-size="9.8" font-weight="500" text-anchor="middle">请求参数</text>
         </g>
 
         <!-- Boundary labels (foreground masks keep routes out of titles) -->
@@ -1146,15 +1146,15 @@ opened. The complete license is preserved in
           <text x="40" y="652" class="t-primary" font-size="12" font-weight="650">图例</text>
           <g data-legend-semantic-kind="backend" data-legend-x="40" data-legend-baseline="672" data-legend-width="68">
             <rect x="40" y="663" width="16" height="10" rx="2.5" class="c-backend" stroke-width="1"/>
-            <text x="62" y="672" class="t-muted" font-size="10" font-weight="500">后端</text>
+            <text x="62" y="672" class="t-muted" font-size="10" font-weight="500">请求处理</text>
           </g>
           <g data-legend-semantic-kind="database" data-legend-x="130" data-legend-baseline="672" data-legend-width="81">
             <rect x="130" y="663" width="16" height="10" rx="2.5" class="c-database" stroke-width="1"/>
-            <text x="152" y="672" class="t-muted" font-size="10" font-weight="500">数据库</text>
+            <text x="152" y="672" class="t-muted" font-size="10" font-weight="500">能力配置</text>
           </g>
           <g data-legend-semantic-kind="external" data-legend-x="233" data-legend-baseline="672" data-legend-width="93">
             <rect x="233" y="663" width="16" height="10" rx="2.5" class="c-external" stroke-width="1"/>
-            <text x="255" y="672" class="t-muted" font-size="10" font-weight="500">外部系统</text>
+            <text x="255" y="672" class="t-muted" font-size="10" font-weight="500">模型服务</text>
           </g>
         </g>
       </svg>

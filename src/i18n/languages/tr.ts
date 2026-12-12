@@ -10,6 +10,8 @@ export const tr: Translation = {
 	[Key.tags]: "Taglar",
 	[Key.categories]: "Katagoriler",
 	[Key.recentPosts]: "Son Paylaşımlar",
+	[Key.recentUpdates]: "Son güncellemeler",
+	[Key.noUpdates]: "Henüz güncellenmiş yazı yok.",
 
 	[Key.comments]: "Yorumlar",
 
@@ -34,5 +36,6 @@ export const tr: Translation = {
 
 	[Key.author]: "Yazar",
 	[Key.publishedAt]: "Yayınlanma:",
+	[Key.updatedAt]: "Güncellenme",
 	[Key.license]: "Lisans",
 };

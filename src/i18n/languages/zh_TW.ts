@@ -10,6 +10,8 @@ export const zh_TW: Translation = {
 	[Key.tags]: "標籤",
 	[Key.categories]: "分類",
 	[Key.recentPosts]: "最新文章",
+	[Key.recentUpdates]: "最近更新",
+	[Key.noUpdates]: "暫無修訂過的文章。",
 
 	[Key.comments]: "評論",
 
@@ -34,5 +36,6 @@ export const zh_TW: Translation = {
 
 	[Key.author]: "作者",
 	[Key.publishedAt]: "發佈於",
+	[Key.updatedAt]: "更新於",
 	[Key.license]: "許可協議",
 };

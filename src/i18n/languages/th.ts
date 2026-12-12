@@ -10,6 +10,8 @@ export const th: Translation = {
 	[Key.tags]: "ป้ายกำกับ",
 	[Key.categories]: "หมวดหมู่",
 	[Key.recentPosts]: "โพสต์ล่าสุด",
+	[Key.recentUpdates]: "อัปเดตล่าสุด",
+	[Key.noUpdates]: "ยังไม่มีบทความที่แก้ไข",
 
 	[Key.comments]: "ความคิดเห็น",
 
@@ -34,5 +36,6 @@ export const th: Translation = {
 
 	[Key.author]: "ผู้เขียน",
 	[Key.publishedAt]: "เผยแพร่เมื่อ",
+	[Key.updatedAt]: "อัปเดตเมื่อ",
 	[Key.license]: "สัญญาอนุญาต",
 };

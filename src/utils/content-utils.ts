@@ -3,6 +3,7 @@ import I18nKey from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 import { getCategoryUrl } from "@utils/url-utils.ts";
 import { postCardConfig } from "@/config";
+import { revisionDate } from "./date-utils";
 
 function comparePosts(
 	a: CollectionEntry<"posts">,
@@ -39,6 +40,18 @@ export async function getSortedPosts() {
 	}
 
 	return sorted;
+}
+
+export async function getUpdatedPosts() {
+	const posts = await getRawSortedPosts();
+	return posts
+		.filter(({ data }) => revisionDate(data.published, data.updated))
+		.sort(
+			(a, b) =>
+				(b.data.updated?.getTime() ?? 0) - (a.data.updated?.getTime() ?? 0) ||
+				b.data.published.getTime() - a.data.published.getTime() ||
+				a.slug.localeCompare(b.slug),
+		);
 }
 export type PostForList = {
 	slug: string;

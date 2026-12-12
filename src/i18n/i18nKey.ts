@@ -7,6 +7,8 @@ enum I18nKey {
 	tags = "tags",
 	categories = "categories",
 	recentPosts = "recentPosts",
+	recentUpdates = "recentUpdates",
+	noUpdates = "noUpdates",
 
 	comments = "comments",
 
@@ -31,6 +33,7 @@ enum I18nKey {
 
 	author = "author",
 	publishedAt = "publishedAt",
+	updatedAt = "updatedAt",
 	license = "license",
 }
 

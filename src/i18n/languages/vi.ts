@@ -10,6 +10,8 @@ export const vi: Translation = {
 	[Key.tags]: "Thẻ",
 	[Key.categories]: "Danh mục",
 	[Key.recentPosts]: "Bài viết mới nhất",
+	[Key.recentUpdates]: "Mới cập nhật",
+	[Key.noUpdates]: "Chưa có bài viết nào được cập nhật.",
 
 	[Key.comments]: "Bình luận",
 
@@ -34,5 +36,6 @@ export const vi: Translation = {
 
 	[Key.author]: "Tác giả",
 	[Key.publishedAt]: "Đăng vào lúc",
+	[Key.updatedAt]: "Cập nhật vào",
 	[Key.license]: "Giấy phép bản quyền",
 };

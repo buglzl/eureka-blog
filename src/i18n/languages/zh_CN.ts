@@ -9,7 +9,9 @@ export const zh_CN: Translation = {
 
 	[Key.tags]: "标签",
 	[Key.categories]: "分类",
-	[Key.recentPosts]: "最新文章",
+	[Key.recentPosts]: "最新发布",
+	[Key.recentUpdates]: "最近更新",
+	[Key.noUpdates]: "暂无修订过的文章。",
 
 	[Key.comments]: "评论",
 
@@ -34,5 +36,6 @@ export const zh_CN: Translation = {
 
 	[Key.author]: "作者",
 	[Key.publishedAt]: "发布于",
+	[Key.updatedAt]: "更新于",
 	[Key.license]: "许可协议",
 };

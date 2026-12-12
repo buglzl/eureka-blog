@@ -10,6 +10,8 @@ export const ko: Translation = {
 	[Key.tags]: "태그",
 	[Key.categories]: "카테고리",
 	[Key.recentPosts]: "최근 게시물",
+	[Key.recentUpdates]: "최근 업데이트",
+	[Key.noUpdates]: "아직 수정된 글이 없습니다.",
 
 	[Key.comments]: "댓글",
 
@@ -34,5 +36,6 @@ export const ko: Translation = {
 
 	[Key.author]: "저자",
 	[Key.publishedAt]: "게시일",
+	[Key.updatedAt]: "수정일",
 	[Key.license]: "라이선스",
 };

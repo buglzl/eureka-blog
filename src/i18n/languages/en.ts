@@ -10,6 +10,8 @@ export const en: Translation = {
 	[Key.tags]: "Tags",
 	[Key.categories]: "Categories",
 	[Key.recentPosts]: "Recent Posts",
+	[Key.recentUpdates]: "Recently updated",
+	[Key.noUpdates]: "No posts have been revised yet.",
 
 	[Key.comments]: "Comments",
 
@@ -34,5 +36,6 @@ export const en: Translation = {
 
 	[Key.author]: "Author",
 	[Key.publishedAt]: "Published at",
+	[Key.updatedAt]: "Updated on",
 	[Key.license]: "License",
 };

@@ -10,6 +10,8 @@ export const ja: Translation = {
 	[Key.tags]: "タグ",
 	[Key.categories]: "カテゴリ",
 	[Key.recentPosts]: "最近の投稿",
+	[Key.recentUpdates]: "最近の更新",
+	[Key.noUpdates]: "更新された記事はまだありません。",
 
 	[Key.comments]: "コメント",
 
@@ -34,5 +36,6 @@ export const ja: Translation = {
 
 	[Key.author]: "作者",
 	[Key.publishedAt]: "公開日",
+	[Key.updatedAt]: "更新日",
 	[Key.license]: "ライセンス",
 };

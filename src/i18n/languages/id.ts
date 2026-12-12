@@ -10,6 +10,8 @@ export const id: Translation = {
 	[Key.tags]: "Tag",
 	[Key.categories]: "Kategori",
 	[Key.recentPosts]: "Postingan Terbaru",
+	[Key.recentUpdates]: "Pembaruan terbaru",
+	[Key.noUpdates]: "Belum ada artikel yang diperbarui.",
 
 	[Key.comments]: "Komentar",
 
@@ -34,5 +36,6 @@ export const id: Translation = {
 
 	[Key.author]: "Penulis",
 	[Key.publishedAt]: "Diterbitkan pada",
+	[Key.updatedAt]: "Diperbarui pada",
 	[Key.license]: "Lisensi",
 };
