@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">一次重试，两种结果</title>
+  <desc id="desc">写入成功后回执丢失。重试改用新编号会产生两行记录，复用同一编号且接收方去重只产生一行记录。</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#edf5ff"/><stop offset="1" stop-color="#cef7ef"/></linearGradient>
+    <g id="job"><rect width="80" height="100" rx="16" fill="currentColor"/><path d="M20 28H60M20 48H60M20 68H42" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
+    <path id="arrow" d="M0 0h95m-18-18 18 18-18 18" fill="none" stroke="#7b90ae" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#153154" font-weight="700">
+    <text x="78" y="94" font-size="27" letter-spacing="4">AI DAILY   /   12.13</text>
+    <text x="74" y="185" font-size="72">One retry</text>
+    <text x="1080" y="177" text-anchor="end" font-size="32" fill="#496485">commit OK  /  receipt lost</text>
+    <rect x="70" y="222" width="1060" height="150" rx="36" fill="#fff"/>
+    <rect x="70" y="396" width="1060" height="150" rx="36" fill="#fff"/>
+    <g font-size="42"><text x="119" y="312">A + B</text><text x="119" y="486">A + A</text></g>
+    <use href="#arrow" x="310" y="297"/><use href="#arrow" x="310" y="471"/>
+    <g font-size="32"><text x="479" y="309" fill="#b84f36">New key</text><text x="479" y="483" fill="#087761">Same key</text></g>
+    <use href="#arrow" x="710" y="297"/><use href="#arrow" x="710" y="471"/>
+    <use href="#job" x="881" y="247" color="#426ce0"/><use href="#job" x="984" y="247" color="#ec7457"/>
+    <use href="#job" x="881" y="421" color="#426ce0"/>
+    <path d="M995 472l20 20 47-49" stroke="#0b9678" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>
