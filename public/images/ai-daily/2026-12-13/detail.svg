@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="482" viewBox="0 0 800 482" role="img" aria-labelledby="title desc">
+<title id="title">同一次提交，两份不同的记录</title><desc id="desc">时序示意   /   恢复前，先按原编号查队列。</desc>
+<rect x="0" y="0" width="800" height="482" fill="#f1f6fd" rx="24"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="600">
+<rect x="34" y="32" width="9" height="35" fill="#2059c5" rx="4"/><text x="61" y="62" font-size="33" fill="#162d4a" text-anchor="start">同一次提交，两份不同的记录</text>
+<text x="239" y="128" font-size="29" fill="#2059c5" text-anchor="middle">工作流</text><text x="606" y="128" font-size="29" fill="#007561" text-anchor="middle">评测队列</text><path d="M239 148V412M606 148V412" fill="none" stroke="#97aec8" stroke-width="4" /><rect x="69" y="152" width="340" height="65" fill="#dae7ff" rx="14"/><text x="239" y="195" font-size="28" fill="#2059c5" text-anchor="middle">后台保存检查点</text><path d="M243 261H599l-18-13m18 13-18 13" fill="none" stroke="#007561" stroke-width="5" /><text x="420" y="244" font-size="27" fill="#007561" text-anchor="middle">提交 A</text><rect x="470" y="286" width="272" height="62" fill="#c9f2e6" rx="14"/><text x="606" y="327" font-size="29" fill="#007561" text-anchor="middle">A 已入队</text><rect x="69" y="286" width="340" height="62" fill="#ffdfdb" rx="14"/><text x="239" y="327" font-size="28" fill="#bd3d2f" text-anchor="middle">此时得知保存失败</text><text x="239" y="393" font-size="28" fill="#162d4a" text-anchor="middle">停止下一步</text><text x="606" y="393" font-size="28" fill="#162d4a" text-anchor="middle">A 仍然存在</text>
+<text x="36" y="450" font-size="26" fill="#425875" text-anchor="start">时序示意   /   恢复前，先按原编号查队列。</text>
+</g></svg>

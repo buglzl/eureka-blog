@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="426" viewBox="0 0 800 426" role="img" aria-labelledby="title desc">
+<title id="title">同一批候选，有多少被错误放行？</title><desc id="desc">OAK-Forge   /   H20 重负载，晋级线 3%，每组 2,640 次判定</desc>
+<rect x="0" y="0" width="800" height="426" fill="#f1f6fd" rx="24"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="600">
+<rect x="34" y="32" width="9" height="35" fill="#2059c5" rx="4"/><text x="61" y="62" font-size="33" fill="#162d4a" text-anchor="start">同一批候选，有多少被错误放行？</text>
+<text x="36" y="145" font-size="29" fill="#162d4a" text-anchor="start">历史基线</text><rect x="225" y="110" width="298.4" height="45" fill="#bd3d2f" rx="6"/><text x="742" y="145" font-size="27" fill="#bd3d2f" text-anchor="end">373 次 · 14.1%</text>
+<text x="36" y="231" font-size="29" fill="#162d4a" text-anchor="start">跨作业检验</text><rect x="225" y="196" width="234.4" height="45" fill="#2059c5" rx="6"/><text x="742" y="231" font-size="27" fill="#2059c5" text-anchor="end">293 次 · 11.1%</text>
+<text x="36" y="317" font-size="29" fill="#162d4a" text-anchor="start">同作业配对</text><rect x="225" y="282" width="44.8" height="45" fill="#007561" rx="6"/><text x="742" y="317" font-size="27" fill="#007561" text-anchor="end">56 次 · 2.1%</text>
+<text x="36" y="394" font-size="26" fill="#425875" text-anchor="start">OAK-Forge   /   H20 重负载，晋级线 3%，每组 2,640 次判定</text>
+</g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+<title id="title">多做对 5 题，哪些题变了？</title><desc id="desc">HarnessNet   /   AppWorld 第二轮，57 题逐一配对</desc>
+<rect x="0" y="0" width="800" height="420" fill="#f1f6fd" rx="24"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="600">
+<rect x="34" y="32" width="9" height="35" fill="#2059c5" rx="4"/><text x="61" y="62" font-size="33" fill="#162d4a" text-anchor="start">多做对 5 题，哪些题变了？</text>
+<text x="342" y="133" font-size="28" fill="#007561" text-anchor="middle">新版成功</text><text x="620" y="133" font-size="28" fill="#bd3d2f" text-anchor="middle">新版失败</text><text x="42" y="210" font-size="29" fill="#162d4a" text-anchor="start">旧版成功</text><text x="42" y="310" font-size="29" fill="#162d4a" text-anchor="start">旧版失败</text><rect x="211" y="154" width="260" height="84" fill="#dfeafa" rx="14"/><text x="341" y="208" font-size="31" fill="#2059c5" text-anchor="middle">45  保持成功</text>
+<rect x="489" y="154" width="260" height="84" fill="#ffdedb" rx="14"/><text x="619" y="208" font-size="31" fill="#bd3d2f" text-anchor="middle">2  退步</text>
+<rect x="211" y="254" width="260" height="84" fill="#c9f2e6" rx="14"/><text x="341" y="308" font-size="31" fill="#007561" text-anchor="middle">7  救回</text>
+<rect x="489" y="254" width="260" height="84" fill="#e2e9f1" rx="14"/><text x="619" y="308" font-size="31" fill="#425875" text-anchor="middle">3  仍未解决</text>
+<text x="36" y="388" font-size="26" fill="#425875" text-anchor="start">HarnessNet   /   AppWorld 第二轮，57 题逐一配对</text>
+</g></svg>
