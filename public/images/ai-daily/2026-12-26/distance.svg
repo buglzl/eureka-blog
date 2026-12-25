@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="560" viewBox="0 0 840 560" role="img" aria-labelledby="title desc">
+<title id="title">换一对天体，两种距离就不一样了</title>
+<desc id="desc">教学示意。恒星和行星相距十，中点离恒星五。行星和卫星相距二，中点离恒星十一。</desc>
+<defs>
+  <radialGradient id="sun"><stop stop-color="#fff6af"/><stop offset="1" stop-color="#ffb544"/></radialGradient>
+  <linearGradient id="planet" x2="0.6" y2="1"><stop stop-color="#a0f5ee"/><stop offset="1" stop-color="#249ada"/></linearGradient>
+  <g id="star"><circle r="36" fill="#ffc54e" opacity=".17"/><circle r="25" fill="url(#sun)"/></g>
+  <g id="world"><circle r="20" fill="url(#planet)"/><path d="M-18 -3 Q0 8 18 -3" fill="none" stroke="#eaffff" stroke-width="4"/></g>
+</defs>
+<rect width="840" height="560" rx="24" fill="#101e41"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="28" fill="#f4f9ff" text-anchor="middle">
+  <g font-size="31" font-weight="bold" text-anchor="start">
+    <text x="38" y="54">看恒星和行星</text><text x="38" y="322">看行星和卫星</text>
+  </g>
+  <g fill="#ffdb8c" text-anchor="end" font-weight="bold">
+    <text x="798" y="54">10 = 2 × 5</text><text x="798" y="322">2 ≠ 2 × 11</text>
+  </g>
+  <path d="M36 264H804" stroke="#475879" stroke-width="2"/>
+  <path d="M90 164H630M90 431H738" stroke="#8295b9" stroke-width="3" stroke-dasharray="5 7"/>
+  <path d="M90 130V116H630V130M630 397V383H738V397" stroke="#63e4ef" stroke-width="4" fill="none"/>
+  <path d="M90 200V215H360V200M90 467V482H684V467" stroke="#ffbb96" stroke-width="4" fill="none"/>
+  <g fill="#63e4ef"><text x="360" y="102">两者相距 10</text><text x="684" y="368">相距 2</text></g>
+  <g fill="#ffbb96"><text x="225" y="249">中点离恒星 5</text><text x="387" y="526">中点离恒星 11</text>
+    <path d="M360 152l12 12-12 12-12-12Z M684 419l12 12-12 12-12-12Z"/>
+  </g>
+  <use href="#star" x="90" y="164"/><use href="#star" x="90" y="431"/>
+  <use href="#world" x="630" y="164"/><use href="#world" x="630" y="431"/>
+  <circle cx="738" cy="431" r="12" fill="#ebeaff"/>
+  <text x="172" y="155">恒星</text><text x="702" y="174">行星</text><text x="431" y="155">中点</text>
+  <text x="172" y="421">恒星</text><text x="554" y="421">行星</text><text x="762" y="483">卫星</text>
+</g></svg>
